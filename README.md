@@ -115,6 +115,11 @@ This project is licensed under the MIT License.
 - [Lucide](https://lucide.dev/) for the beautiful icons
 - [Tailwind CSS](https://tailwindcss.com/) for the utility-first CSS framework
 
+## Live Demo
+- 🚀 Live App: [Recipe Ideas](https://wd5flw-5173.csb.app/)
+- 💻 Source Code (CodeSandbox): [View on CodeSandbox](https://codesandbox.io/p/github/KunalBishwal/Recipe-Ideas/main)
+
+
 ---
 
 Made with ❤️ for food lovers everywhere! 🍽️
